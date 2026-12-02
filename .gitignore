@@ -1,0 +1,7 @@
+# amgz-1dffeb
+.venv/
+.DS_Store
+*.log
+coverage/
+luac.out
+*.luac
